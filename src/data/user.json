@@ -1,0 +1,13 @@
+[
+{
+    "role":"FD",
+    "username":"iamfd",
+    "url":"frontdesk/dashboard"
+},
+{
+    "role":"SUP",
+    "username":"iamsup",
+    "url":"supervisor/dashboard"
+}
+
+]
