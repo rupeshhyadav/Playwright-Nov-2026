@@ -23,3 +23,10 @@
   2. use config file env.ts for fetching all env properties and 
       export that data and use it in playwright config
 */
+
+/* how to validate json schema
+  1. install ajv library
+  2. it gives a validate checker function - pass your schema(generate schema from online generator) and response body to that function
+  3. It returns a boolean true or false ( returns error also)
+  4. write a new file in util folder as validateJsonSchema.ts and call it from your test
+  */
