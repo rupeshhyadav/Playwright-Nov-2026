@@ -17,3 +17,9 @@
  7. CSS
  8. xpath
 */
+
+/* how to run on multiple envs
+  1. make base url configurable
+  2. use config file env.ts for fetching all env properties and 
+      export that data and use it in playwright config
+*/

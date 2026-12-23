@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { ENV } from './src/config/env';
 
 /**
  * Read environment variables from file.
@@ -34,6 +35,12 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
+    {
+      name:'api',
+      testDir:'./tests/api',
+      use:
+      {baseURL:ENV.apiBaseUrl}
+    },
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
